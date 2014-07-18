@@ -11,3 +11,7 @@ The source code is comprised of Java modules, CSS, XML schemas and special setti
 * MIB: framework for the Medieval Irish Bilingualism project - <http://mib.histei.info/mib.xml>
 
 These can all be installed with their corresponding links in Oxygen.
+
+## OK, how do I install this beast?
+
+To automatically install them through Oxygen, enter the URL for the framework you'd like to use in the editor options. When I release new versions, Oxygen can (and will) automatically inform you of updates and allow you to install them.
