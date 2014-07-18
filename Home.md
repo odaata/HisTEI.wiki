@@ -14,4 +14,4 @@ These can all be installed with their corresponding links in Oxygen.
 
 ## OK, how do I install this beast?
 
-To automatically install them through Oxygen, enter the URL for the framework you'd like to use in the editor options. When I release new versions, Oxygen can (and will) automatically inform you of updates and allow you to install them.
+To automatically install them through Oxygen, enter the URL for the framework you'd like to use in the editor options. When new versions are released, Oxygen can (and will) automatically inform you of updates and allow you to install them.
