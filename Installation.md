@@ -14,7 +14,7 @@ Once you have Oxygen installed, here are the steps you need to follow to install
 *     Select `Add-ons` in the left-hand column
 *     Ensure `Enable automatic updates checking` is checked
 *     Click the `Add` button on the bottom right
-*     In the `URL` box, type or copy/paste the URL to the HisTEI framework you're interested in, which you can get on the Wiki Home page [https://github.com/odaata/HisTEI/wiki#what-it-is-bro](here).
+*     In the `URL` box, type or copy/paste the URL to the HisTEI framework you're interested in, which you can get on the Wiki Home page [here](https://github.com/odaata/HisTEI/wiki#what-it-is-bro).
 *     Click `OK`
 *     Close out of the `Options` screen
 *     Click on the `Help` menu and then `Manage add-ons...`
