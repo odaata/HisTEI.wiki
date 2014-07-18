@@ -8,7 +8,7 @@ The source code is comprised of Java modules, CSS, XML schemas and special setti
 * HisTEI: base framework for English - <http://histei.histei.info/HisTEI.xml>
 * EMST: framework for English used by the [Emerging Standards](http://www.emergingstandards.eu/) project - <http://emst.histei.info/emst.xml>
 * Amsterdam: framework for Dutch used as part of my dissertation project - <http://amsterdam.histei.info/amsterdam.xml>
-* MIB: framework for the Medieval Irish Bilingualism project - <http://mib.histei.info/mib.xml>
+* MIB: framework for the [Medieval Irish Bilingualism](http://www.medievalirishbilingualism.eu/) project - <http://mib.histei.info/mib.xml>
 
 These can all be installed with their corresponding links in Oxygen.
 
