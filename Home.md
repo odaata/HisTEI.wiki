@@ -1,9 +1,9 @@
 # Welcome to the HisTEI wiki!
 
-HisTEI is an open-source framework for the Oxygen XML Editor that allows historians and historical linguists to transcribe texts in TEI in a word-processor-like view. The source code is comprised of Java modules, CSS, XML schemas and special settings that Oxygen uses to put them all together in framework files.
+HisTEI is an open-source framework for the Oxygen XML Editor that allows historians and historical linguists to transcribe texts in TEI in a word-processor-like view. This wiki serves as the main documentation portal for the project and can be edited by anyone with GitHub access.
 
 ## What it is, bro?
-HisTEI offers a base set of framework files, which projects can then customize for their own use. Currently, there are a few frameworks available:
+The source code is comprised of Java modules, CSS, XML schemas and special settings that Oxygen uses to put them all together in framework files. These files are then packaged for users to install within Oxygen. HisTEI offers a base set of framework files, which projects can then customize for their own use. Currently, there are a few custom frameworks available:
 
 * HisTEI: base framework for English - <http://histei.histei.info/HisTEI.xml>
 * EMST: framework for English used by the Emerging Standards project - <http://emst.histei.info/emst.xml>
