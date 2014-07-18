@@ -15,3 +15,17 @@ These can all be installed with their corresponding links in Oxygen.
 ## OK, how do I install this beast?
 
 To automatically install them through Oxygen, enter the URL for the framework you'd like to use in the editor options. When new versions are released, Oxygen can (and will) automatically inform you of updates and allow you to install them.
+
+
+*     Click on the Options menu and then Preferences... 
+*     Select Add-ons in the left-hand column
+*     Ensure Enable automatic updates checking is checked
+*     Click the Add button on the bottom right
+*     With the URL box, type or browse the path to your local Dropbox folder
+*     Locate the HisTEI folder and then the folder of the framework you're interested in
+*     Select the XML file (e.g. HisTEI.xml) for your framework and click OK
+*     Close out of the Options screen
+*     Click on the Help menu and then Manage add-ons...
+*     Oxygen will look for new versions of the add-on and then you can select it to be installed
+*     Accept the license and it's OK that the package isn't signed since you're getting it via Dropbox
+*     Restart Oxygen and then you'll see your framework in action next time you load a TEI file
