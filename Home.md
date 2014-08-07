@@ -16,4 +16,6 @@ The source code is comprised of Java modules, CSS, XML schemas and special setti
 
 These can all be installed with their corresponding links in Oxygen.
 
+## Where're we goin'?
 
+Check out the [Roadmap](https://github.com/odaata/HisTEI/wiki/Roadmap) or scratchpad of new things to add to HisTEI
