@@ -3,7 +3,7 @@
 1. First, you'll need to install Oxygen and the framework of your choice.
 1. Next, you'll need to setup your project directory
 
-## <oXygen/> XML Editor
+## \<oXygen\/\> XML Editor
 
 * Think of it as a word processor on steroids – text editing and oh so much more!
 * EMST framework is a set of schemas, css styles, java modules and special properties in Oxygen, so it’s customized to handle TEI for historical documents
