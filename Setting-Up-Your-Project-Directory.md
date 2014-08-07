@@ -16,3 +16,11 @@
 * In Oxygen, `Choose Project` > `New Project…` and save the file into the directory you just setup. Name it whatever you want to call your project. For example, The city you're working on: `Amsterdam`
 * You’ll see a new file created in the root of the directory you chose. This holds all the pointers to other directories as well as settings specific to the project (though that isn’t important right now ;-)
 * Projects are managed on the left-hand side of the Oxygen screen. Right-click on the Project name and use Add Folder… several times to add the subdirectories you just created. Oxygen now has links to these files and you can browse them as you would on your file system. (Note: you can also add just the root directory, but I prefer having each separate)
+
+## Contextual Information
+
+* Now you need to initialize your contextual information, so you can start adding to it as you transcribe. 
+* Choose `File` > `New…`  In the tree, expand `HisTEI` (or your project's name) underneath the `Framework templates` folder. Select one of the templates for contextual information (i.e. person, place, org, or genre) and click `Create`. 
+* This will open the file in Oxygen. Save it into the `contextual_info` directory you created earlier with the exact same name as in the previous list (i.e. `person.xml`, `place.xml`, `org.xml` or `genre.xml`). 
+* Do this for each file and save it in your `contextual_info` directory. 
+* After these files are in place, as you make changes, the dropdown boxes will be updated within the texts you’re working on.
