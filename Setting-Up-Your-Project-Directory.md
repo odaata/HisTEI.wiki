@@ -8,7 +8,7 @@
 * Also create a directory called `transcriptions`. If you plan to create composite TEI texts (i.e. one big text made of lots of smaller texts of different types), then you might want to create a separate sub-directory for each text. This is something to be added in the future.
 * Also, **DO** come up with a naming system for your texts. Your project should develop general guidelines for this – follow them and make sure the IDs are clear to you (i.e. human readable). Use these IDs to name your transcription and image files and sub-directories – this creates an inherent link between these items within the file system itself.
 
-## Projects
+## Oxy-Projects
 
 * Once your project directory is setup, you’ll need to configure Oxygen to work with it.
 * Oxygen uses the concept of projects to organize files and folders related to a specific project
