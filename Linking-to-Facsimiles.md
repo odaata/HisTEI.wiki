@@ -1,0 +1,11 @@
+## The `<facsimile/>` element
+
+* This element holds all the links to any digital reproduction of the original text being transcribed.
+* These items are then linked to various places in the body of the text, e.g. with each page break where one photo is one page of text. They can also be linked on other elements, like on the `<div/>` element.
+* To link to a directory containing all the digital images of your document, click the `Choose…` button in the `<facsimile/>` element (below the TEI Header) or click the button on the Contextual Info toolbar. Select the directory that has all the images related to the current document. 
+* Your Oxygen framework will scan the directory for files and import those files into `<graphic/>` and/or `<media/>` elements beneath `<facsimile/>`.
+* Currently, the framework only allows JPEG, PNG and PDF files to be attached. If you need more types, let us know which ones and we’ll add them.
+* During the import, an ID is generated for each file found using an abbreviation for the file type along with a number representing the alphabetical order of the file in the directory. So the first image in the directory when sorted alphabetically gets the ID `image_001` and the first pdf gets the name `pdf_001`.
+* You can change these IDs to reflect something that is easier for you to remember. The ID you come up with must start with a letter and cannot have any spaces or weird characters other than an underscore (_). So stick close to the pattern. If you put in something that’s not allowed, you should see a red line below it in the editor to show you there’s a problem.
+* You can link parts of your text to these images and/or pdfs in page breaks and divisions (or main sections) in a text.  Both of these XML nodes (`<pb/>` and `<div>`) have a control labeled `Facsimile(s)` for linking to images or other media found under the `<facsimile/>` node. Each place can have multiple facsimiles associated with it, e.g. several pics of the same, tough to read section of a manuscript). Click more than one box in the control to reflect this. 
+* On a side note, linking just to sections might be useful, for the case when you have a separate pic for the address and/or envelope for each letter you transcribe. You can associate this pic with the just division that holds the address (as opposed to a page break).
