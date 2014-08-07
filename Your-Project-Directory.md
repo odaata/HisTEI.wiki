@@ -1,3 +1,5 @@
+## Setting up your very own project directory
+
 * To keep things simple for me (the programmer) and you (the dashing young researcher), you should pick a single directory to be your project’s directory.
 * It’s a good idea to choose a directory that is automagically backed up and/or that you might want to share with others (a la Dropbox or Google Drive – or for the more security-minded - SpiderOak ;-)
 * This directory will hold subdirectories for contextual information (i.e. data about people, places and things related to the texts), images, and transcriptions. Later you could also store other related data and/or search results while you’re working on your next major breakthrough in historical linguistics.
