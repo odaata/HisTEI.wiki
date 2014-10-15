@@ -9,10 +9,10 @@ Check out the [Getting Started](https://github.com/odaata/HisTEI/wiki/Getting-St
 ## What it is, bro?
 The source code is comprised of Java modules, CSS, XML schemas and special settings that Oxygen uses to put them all together in framework files. These files are then packaged for users to install within Oxygen. HisTEI offers a base set of framework files, which projects can then customize for their own use. Currently, there are a few custom frameworks available:
 
-* HisTEI: base framework for English - <http://histei.histei.info/HisTEI.xml>
-* EMST: framework for English used by the [Emerging Standards](http://www.emergingstandards.eu/) project - <http://emst.histei.info/emst.xml>
-* Amsterdam: framework for Dutch used as part of my dissertation project - <http://amsterdam.histei.info/amsterdam.xml>
-* MIB: framework for the [Medieval Irish Bilingualism](http://www.medievalirishbilingualism.eu/) project - <http://mib.histei.info/mib.xml>
+* HisTEI: base framework for English - <http://frameworks.histei.info/HisTEI.xml>
+* EMST: framework for English used by the [Emerging Standards](http://www.emergingstandards.eu/) project - <http://frameworks.histei.info/emst.xml>
+* Amsterdam: framework for Dutch used as part of my dissertation project - <http://frameworks.histei.info/amsterdam.xml>
+* MIB: framework for the [Medieval Irish Bilingualism](http://www.medievalirishbilingualism.eu/) project - <http://frameworks.histei.info/mib.xml>
 
 These can all be installed with their corresponding links in Oxygen.
 
