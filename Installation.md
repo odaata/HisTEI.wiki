@@ -8,7 +8,7 @@ First you need to install Oxygen XML Editor (version **15.2** or higher). You ca
 
 ### Note to Mac Users
 
-The framework requires Java 7.0 to run. To avoid problems, download the version that runs on OS X 10.8 or higher - i.e. you need OS X 10.8 or higher to run the HisTEI framework. On the Oxygen [download page] (http://oxygenxml.com/download_oxygenxml_editor.html?os=MacOSX), you can find the link down a bit on the left hand side that reads something like:
+The framework requires Java 7.0 to run. To avoid problems, download the version that runs on OS X 10.8 or higher - i.e. you need OS X 10.8 or higher to run the HisTEI framework. On the Oxygen [download page] (http://oxygenxml.com/download_oxygenxml_editor.html?os=MacOSX), you can find the link down a bit on the right-hand side that reads something like:
 
 > If you have OS X 10.8 or 10.9, you can use the [OS X 10.8 and later (Includes Java SE 8)] (http://oxygenxml.com/InstData/Editor/MacOSX/VM/oxygen.tar.gz) download. In this case Java is no longer required to be installed separately. If you encounter any issues with this distribution, we strongly recommend downloading and using the standard distribution that uses Java SE 6.
 
