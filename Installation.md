@@ -4,7 +4,7 @@ To automatically install them through Oxygen, enter the URL for the framework yo
 
 ## So let's get going. 
 
-First you need to install Oxygen XML Editor (version **15.2** or higher). You can get it from [here](http://oxygenxml.com/download_oxygenxml_editor.html). They offer a one month trial period, but you'll have to buy a license, if you want to use it long-term. I know, I know, that's not cool, but it's easier than trying to come up with your own XML editor and the academic prices aren't bad.
+First you need to install Oxygen XML Editor (version **26.1** or higher). You can get it from [here](http://oxygenxml.com/download_oxygenxml_editor.html). They offer a one month trial period, but you'll have to buy a license, if you want to use it long-term. I know, I know, that's not cool, but it's easier than trying to come up with your own XML editor and the academic prices aren't bad.
 
 ### Note to Mac Users
 
